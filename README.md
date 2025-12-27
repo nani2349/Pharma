@@ -287,8 +287,8 @@ MIT License - feel free to use for personal or commercial projects.
 ## 📧 Contact
 
 - **Project**: PharmaFlow
-- **Developer**: Saisrikar Kokku
-- **Email**: [Your Email]
+- **Developer**: Pusuluri Tarun
+- **Email**: nani234918@gmail.com
 
 ---
 
