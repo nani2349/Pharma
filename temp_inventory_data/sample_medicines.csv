@@ -1,0 +1,23 @@
+﻿Medicine Name,Generic Name,Category,SKU,Dosage Form,Strength,Manufacturer,Requires Prescription,Reorder Level,Max Stock Level,Batch Number,Quantity,Manufacturing Date,Expiry Date,Cost Price,Selling Price,Supplier,Location,Barcode,HSN Code,Notes
+Paracetamol 500mg,Acetaminophen,Painkillers,PARA-500-TAB,Tablet,500mg,Apollo Pharma,No,100,500,BT-2024-001,250,2024-01-15,2025-12-31,8.50,12.00,MedSupply Co,Shelf A1,8901234567890,30049099,Fast-moving item
+Paracetamol 500mg,Acetaminophen,Painkillers,PARA-500-TAB,Tablet,500mg,Apollo Pharma,No,100,500,BT-2024-002,180,2024-03-10,2026-02-28,8.00,12.00,MedSupply Co,Shelf A1,8901234567890,30049099,Second batch
+Amoxicillin 500mg,Amoxicillin,Antibiotics,AMOX-500-CAP,Capsule,500mg,Beta Pharma,Yes,50,300,BT-2024-010,120,2024-02-01,2025-08-31,18.00,25.00,PharmaDist Ltd,Refrigerator,8901234567901,30042000,Keep refrigerated
+Cetirizine 10mg,Cetirizine,Allergy,CETI-10-TAB,Tablet,10mg,Gamma Labs,No,80,400,BT-2024-015,200,2024-01-20,2026-01-20,5.00,8.00,MedSupply Co,Shelf B2,8901234567902,30049011,Antihistamine
+Cough Syrup 100ml,Dextromethorphan,Cold & Flu,COUGH-100-SYR,Syrup,100ml,Delta Meds,No,60,250,BT-2024-020,150,2024-02-15,2025-11-30,45.00,65.00,PharmaDist Ltd,Shelf C1,8901234567903,30049031,Shake well
+Vitamin D3 1000IU,Cholecalciferol,Vitamins & Supplements,VITD-1000-CAP,Capsule,1000IU,Epsilon Health,No,100,500,BT-2024-025,300,2024-01-10,2026-06-30,12.00,18.00,HealthSupply Inc,Shelf D1,8901234567904,30049041,Daily supplement
+Ibuprofen 400mg,Ibuprofen,Painkillers,IBU-400-TAB,Tablet,400mg,Apollo Pharma,No,90,450,BT-2024-030,25,2024-03-01,2025-09-30,10.00,15.00,MedSupply Co,Shelf A2,8901234567905,30049099,Low stock alert
+Metformin 500mg,Metformin,Diabetes Care,MET-500-TAB,Tablet,500mg,Zeta Pharma,Yes,120,600,BT-2024-035,400,2024-02-20,2026-05-31,6.00,10.00,DiabetesCare Ltd,Shelf E1,8901234567906,30049051,For diabetes
+Omeprazole 20mg,Omeprazole,Gastro,OMEP-20-CAP,Capsule,20mg,Theta Meds,Yes,70,350,BT-2024-040,180,2024-01-25,2025-12-31,15.00,22.00,PharmaDist Ltd,Shelf F1,8901234567907,30049061,Proton pump inhibitor
+Aspirin 75mg,Acetylsalicylic Acid,Cardiovascular,ASP-75-TAB,Tablet,75mg,Iota Cardio,Yes,100,500,BT-2024-045,320,2024-02-10,2026-03-31,4.00,7.00,CardioMeds Inc,Shelf G1,8901234567908,30049071,Blood thinner
+Baby Lotion 200ml,Moisturizer,Baby Care,BABY-LOT-200,Lotion,200ml,Kappa Kids,No,50,200,BT-2024-050,80,2024-03-05,2026-08-31,85.00,120.00,BabyCare Ltd,Shelf H1,8901234567909,33049010,Hypoallergenic
+Antiseptic Cream 30g,Povidone-Iodine,First Aid,ANTI-30-CRM,Cream,30g,Lambda Care,No,60,300,BT-2024-055,140,2024-01-30,2025-10-31,25.00,35.00,FirstAid Co,Shelf I1,8901234567910,30049081,For wounds
+Vitamin C 500mg,Ascorbic Acid,Vitamins & Supplements,VITC-500-TAB,Tablet,500mg,Epsilon Health,No,110,550,BT-2024-060,280,2024-02-25,2026-07-31,8.00,12.00,HealthSupply Inc,Shelf D2,8901234567911,30049041,Immunity booster
+Azithromycin 500mg,Azithromycin,Antibiotics,AZI-500-TAB,Tablet,500mg,Beta Pharma,Yes,40,200,BT-2024-065,90,2024-03-15,2025-12-31,35.00,50.00,PharmaDist Ltd,Shelf B1,8901234567912,30042000,Z-pack antibiotic
+Loratadine 10mg,Loratadine,Allergy,LORA-10-TAB,Tablet,10mg,Gamma Labs,No,75,375,BT-2024-070,160,2024-02-05,2026-04-30,6.00,10.00,MedSupply Co,Shelf B3,8901234567913,30049011,Non-drowsy
+Insulin Glargine 100IU,Insulin Glargine,Diabetes Care,INS-100-INJ,Injection,100IU/ml,Zeta Pharma,Yes,30,150,BT-2024-075,45,2024-01-15,2025-06-30,450.00,650.00,DiabetesCare Ltd,Refrigerator,8901234567914,30043100,Keep refrigerated
+Diclofenac Gel 30g,Diclofenac,Painkillers,DIC-30-GEL,Gel,30g,Apollo Pharma,No,50,250,BT-2024-080,110,2024-03-20,2026-01-31,55.00,80.00,MedSupply Co,Shelf A3,8901234567915,30049099,Topical pain relief
+Ranitidine 150mg,Ranitidine,Gastro,RAN-150-TAB,Tablet,150mg,Theta Meds,No,65,325,BT-2024-085,15,2024-02-28,2025-07-31,8.00,12.00,PharmaDist Ltd,Shelf F2,8901234567916,30049061,Low stock - H2 blocker
+Atorvastatin 10mg,Atorvastatin,Cardiovascular,ATO-10-TAB,Tablet,10mg,Iota Cardio,Yes,85,425,BT-2024-090,220,2024-01-20,2026-02-28,12.00,18.00,CardioMeds Inc,Shelf G2,8901234567917,30049071,Cholesterol medication
+Baby Powder 100g,Talcum Powder,Baby Care,BABY-POW-100,Powder,100g,Kappa Kids,No,45,225,BT-2024-095,95,2024-03-10,2026-09-30,40.00,60.00,BabyCare Ltd,Shelf H2,8901234567918,33049010,Gentle formula
+Bandages Pack,Adhesive Bandages,First Aid,BAND-PACK,Pack,20pcs,Lambda Care,No,70,350,BT-2024-100,180,2024-02-15,2027-12-31,15.00,25.00,FirstAid Co,Shelf I2,8901234567919,30051010,Assorted sizes
+Multivitamin Tablets,Mixed Vitamins,Vitamins & Supplements,MULTI-TAB,Tablet,Daily,Epsilon Health,No,95,475,BT-2024-105,260,2024-01-25,2026-05-31,20.00,30.00,HealthSupply Inc,Shelf D3,8901234567920,30049041,Complete nutrition
